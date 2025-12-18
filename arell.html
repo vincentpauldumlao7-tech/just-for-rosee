@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You, Rose 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', 'Poppins', cursive;
+      background: url("lilies.jpg") no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #444;
+    }
+
+    /* Card message */
+    .card {
+      margin-top: 40px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 20px;
+      width: 340px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: #ff6fae;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Conveyor section */
+    .conveyor-container {
+      margin-top: 50px;
+      width: 100%;
+      overflow: hidden;
+      padding: 30px 0;
+    }
+
+    .conveyor {
+      display: flex;
+      width: max-content;
+      animation: move 18s linear infinite;
+    }
+
+    .conveyor img {
+      width: 220px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin: 0 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    @keyframes move {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* Return button */
+    .return-container {
+      margin: 25px 0 40px;
+    }
+
+    .return-btn {
+      background: #ff6fae;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 26px;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .return-btn:hover {
+      background: #ff4f9a;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top card message -->
+  <div class="card">
+    <h2>Dear Rose 🤍</h2>
+    <p>
+      My First time courting. First liking someone else. Everything is my first time. Though, I promise you I'll do my best to prove my feelings for you. Simula pa lang, I admired you. Para kang tala na pinakamaliwanag sa gabi. You shine when you thought you lost your light. In my mundane dark life, I want you to be part of it, to shine and lighten up my horizon. I hope I can be part of your life too. I will wait for your answer don't worry I'll be just right here, Rose.🌸
+    </p>
+  </div>
+
+  <!-- Conveyor belt images -->
+  <div class="conveyor-container">
+    <div class="conveyor">
+      <img src="rose1.jpg" alt="Rose 1">
+      <img src="rose2.jpg" alt="Rose 2">
+      <img src="rose3.jpg" alt="Rose 3">
+
+      <!-- duplicate for smooth loop -->
+      <img src="rose1.jpg" alt="Rose 1">
+      <img src="rose2.jpg" alt="Rose 2">
+      <img src="rose3.jpg" alt="Rose 3">
+    </div>
+  </div>
+
+  <!-- Return button -->
+  <div class="return-container">
+    <button class="return-btn" onclick="goBack()">Return to 1st page.</button>
+  </div>
+
+  <script>
+    function goBack() {
+      window.location.href = "rose.html"; // change if your first file has a different name
+    }
+  </script>
+
+</body>
+</html>

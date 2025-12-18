@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Just For You 💕</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', 'Poppins', cursive;
+      background: url("lilies.jpg") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #444;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 20px;
+      width: 320px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      color: #ff6fae;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      background: #ff8fc7;
+      border: none;
+      border-radius: 25px;
+      padding: 10px 18px;
+      margin: 6px;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+      background: #ff6fae;
+      transform: scale(1.05);
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 15px;
+      color: #555;
+      min-height: 70px;
+    }
+
+    .heart {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    /* Next button below the card */
+    .next-container {
+      margin-top: 20px;
+    }
+
+    .next-btn {
+      background: #ff6fae;
+      font-weight: bold;
+      padding: 12px 22px;
+      font-size: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .next-btn:hover {
+      background: #ff4f9a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">💖</div>
+    <h1>Hello, Miss Rosee!</h1>
+    <p>I hope this makes you happy, as much you make me happy. ✨</p>
+
+    <div class="buttons">
+      <button onclick="showMessage(1)">💐 Click me</button>
+      <button onclick="showMessage(2)">🌸 Click me</button>
+      <button onclick="showMessage(3)">💝 Click me</button>
+      <button onclick="showMessage(4)">🌷 Click me</button>
+    </div>
+
+    <div class="message" id="message"></div>
+  </div>
+
+  <!-- Button below the card -->
+  <div class="next-container">
+    <button class="next-btn" onclick="goNext()">Read next, Rose.🎀</button>
+  </div>
+
+  <script>
+    function showMessage(num) {
+      const messageBox = document.getElementById("message");
+
+      if (num === 1) {
+        messageBox.innerHTML = "This is my first time making something like this, you're also the first girl I like this much, Rose. 💕";
+      } 
+      else if (num === 2) {
+        messageBox.innerHTML = "No matter what, I'm not giving up on you. I don't care how tough things get, I will always choose you, Rose. ✨🌷";
+      } 
+      else if (num === 3) {
+        messageBox.innerHTML = "You are appreciated more than words can ever explain 💖 Always remember that.";
+      } 
+      else if (num === 4) {
+        messageBox.innerHTML = "Just like lilies, your presence makes everything feel calmer, softer, and more beautiful 🤍🌸";
+      }
+    }
+
+    function goNext() {
+      window.location.href = "arell.html";
+    }
+  </script>
+
+</body>
+</html>
